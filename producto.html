@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rolex Submariner Date | Tempus Elite</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <!-- Navbar (igual que en otros) -->
+    <nav class="navbar">...</nav>
+
+    <!-- Product Detail -->
+    <section class="product-detail">
+        <div class="product-detail-container">
+            <div class="product-gallery">
+                <div class="gallery-main">
+                    <img src="assets/images/rolex-submariner-hero.jpg" alt="Rolex Submariner Date" id="main-image">
+                </div>
+                <div class="gallery-thumbnails">
+                    <img src="assets/images/rolex-submariner-1.jpg" alt="Vista frontal" onclick="changeImage(this.src)">
+                    <img src="assets/images/rolex-submariner-2.jpg" alt="Vista lateral" onclick="changeImage(this.src)">
+                    <img src="assets/images/rolex-submariner-3.jpg" alt="En muñeca" onclick="changeImage(this.src)">
+                </div>
+            </div>
+            <div class="product-info">
+                <h1>Submariner Date</h1>
+                <p class="product-collection">Rolex | Oyster Perpetual</p>
+                <div class="product-price">$9,500</div>
+                
+                <!-- Storytelling Capa 3: La Pieza -->
+                <div class="product-story">
+                    <h3>La pieza</h3>
+                    <p>El Submariner Date no es solo un reloj de buceo; es el compañero de las profundidades desde 1953. Cada vuelta del bisel unidireccional es un compromiso con la seguridad. Cada marcador luminiscente, una promesa de legibilidad en la oscuridad. Quien porta un Submariner lleva consigo el espíritu de la exploración submarina.</p>
+                </div>
+
+                <!-- Especificaciones discretas -->
+                <div class="product-specs">
+                    <h4>Especificaciones</h4>
+                    <ul>
+                        <li><span>Caja:</span> 41 mm, acero Oystersteel</li>
+                        <li><span>Movimiento:</span> Perpetual, mecánico de cuerda automática</li>
+                        <li><span>Hermeticidad:</span> 300 m (1000 pies)</li>
+                        <li><span>Bisel:</span> Cerámico negro, unidireccional</li>
+                    </ul>
+                </div>
+
+                <!-- CTA Fijo (en móvil) -->
+                <div class="product-actions">
+                    <button class="btn btn-primary" onclick='addToCart({id: "rolex-001", name: "Submariner Date", price: 9500, image: "assets/images/rolex-submariner.jpg", quantity: 1})'>ADQUIRIR</button>
+                    <button class="btn btn-wishlist">♡ GUARDAR</button>
+                </div>
+
+                <!-- Badge de autenticidad -->
+                <div class="authenticity-badge">
+                    <span>Certificado de Autenticidad</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer y scripts -->
+    <footer class="footer">...</footer>
+
+    <script>
+        function changeImage(src) {
+            document.getElementById('main-image').src = src;
+        }
+    </script>
+    <script src="js/main.js"></script>
+    <script src="js/cart.js"></script>
+</body>
+</html>

@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rolex | Tempus Elite</title>
+    <meta name="description" content="Colección Rolex en Tempus Elite: Descubra la precisión, conquista y estatus de los relojes Rolex.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;600;700&family=Inter:wght@300;400;500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+    <!-- Navbar (igual que en index) -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <a href="/">TEMPUS ELITE</a>
+            </div>
+            
+            <button class="hamburger" id="hamburger" aria-label="Menú">
+                <span></span><span></span><span></span>
+            </button>
+
+            <div class="nav-menu" id="nav-menu">
+                <ul>
+                    <li class="dropdown">
+                        <a href="/collections.html" class="nav-link dropdown-toggle">COLECCIONES</a>
+                        <ul class="dropdown-menu">
+                            <li><a href="/collections/rolex.html" class="dropdown-item">ROLEX</a></li>
+                            <li><a href="/collections/patek-philippe.html" class="dropdown-item">PATEK PHILIPPE</a></li>
+                            <li><a href="/collections/audemars-piguet.html" class="dropdown-item">AUDEMARS PIGUET</a></li>
+                            <li><a href="/collections/omega.html" class="dropdown-item">OMEGA</a></li>
+                        </ul>
+                    </li>
+                    <li><a href="/about.html" class="nav-link">ABOUT</a></li>
+                    <li><a href="/contact.html" class="nav-link">CONTACTO</a></li>
+                </ul>
+            </div>
+
+            <div class="nav-icons">
+                <a href="/wishlist.html" class="icon-heart" aria-label="Lista de deseos">
+                    <span class="heart-icon">♡</span>
+                </a>
+                <a href="/cart.html" class="icon-cart" aria-label="Carrito" id="cart-icon">
+                    <span class="cart-icon">🛒</span>
+                    <span class="cart-count">0</span>
+                </a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero de la Marca -->
+    <section class="brand-hero" style="height: 60vh; background: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)), url('https://images.unsplash.com/photo-1547996160-81dfa63595aa?ixlib=rb-4.0.3&auto=format&fit=crop&w=1350&q=80'); background-size: cover; background-position: center; display: flex; align-items: center; justify-content: center; text-align: center;">
+        <div class="brand-hero-content">
+            <h1>Rolex</h1>
+            <p class="brand-tagline">Precisión, conquista y estatus</p>
+        </div>
+    </section>
+
+    <!-- Storytelling de la Marca -->
+    <section class="brand-story">
+        <div class="container">
+            <div class="story-text" style="max-width: 800px; margin: 0 auto; text-align: center; padding: 60px 20px;">
+                <p style="font-size: 1.3rem; font-family: var(--font-serif); line-height: 1.8;">Desde 1905, Rolex ha redefinido el significado de la precisión. Cada pieza es una conquista de la ingeniería, un símbolo de estatus que ha acompañado a exploradores, artistas y visionarios. Más que un cronómetro, un Rolex es un testimonio de logro.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Grid de Productos -->
+    <section class="collection-products">
+        <div class="container">
+            <h2 class="section-title" style="text-align: center; margin-bottom: 50px;">Colección Destacada</h2>
+            <div class="product-grid">
+                <!-- Producto 1 -->
+                <div class="product-card">
+                    <a href="/product.html?slug=rolex-submariner-date">
+                        <div class="product-image">
+                            <img src="https://images.unsplash.com/photo-1547996160-81dfa63595aa?ixlib=rb-4.0.3&auto=format&fit=crop&w=1350&q=80" alt="Rolex Submariner Date" loading="lazy">
+                        </div>
+                        <h3 class="product-title">Submariner Date</h3>
+                        <p class="product-price">$9,500</p>
+                    </a>
+                    <button class="btn btn-add-to-cart" onclick='addToCart({id: "rolex-001", name: "Submariner Date", price: 9500, image: "https://images.unsplash.com/photo-1547996160-81dfa63595aa?ixlib=rb-4.0.3&auto=format&fit=crop&w=1350&q=80"})'>AÑADIR</button>
+                </div>
+                <!-- Producto 2 -->
+                <div class="product-card">
+                    <a href="/product.html?slug=rolex-daytona">
+                        <div class="product-image">
+                            <img src="https://images.unsplash.com/photo-1523170335258-f5ed11844a49?ixlib=rb-4.0.3&auto=format&fit=crop&w=1350&q=80" alt="Rolex Daytona" loading="lazy">
+                        </div>
+                        <h3 class="product-title">Cosmograph Daytona</h3>
+                        <p class="product-price">$14,000</p>
+                    </a>
+                    <button class="btn btn-add-to-cart" onclick='addToCart({id: "rolex-002", name: "Cosmograph Daytona", price: 14000, image: "https://images.unsplash.com/photo-1523170335258-f5ed11844a49?ixlib=rb-4.0.3&auto=format&fit=crop&w=1350&q=80"})'>AÑADIR</button>
+                </div>
+                <!-- Producto 3 -->
+                <div class="product-card">
+                    <a href="/product.html?slug=rolex-gmt-master">
+                        <div class="product-image">
+                            <img src="https://images.unsplash.com/photo-1547996160-81dfa63595aa?ixlib=rb-4.0.3&auto=format&fit=crop&w=1350&q=80" alt="Rolex GMT-Master II" loading="lazy">
+                        </div>
+                        <h3 class="product-title">GMT-Master II</h3>
+                        <p class="product-price">$10,200</p>
+                    </a>
+                    <button class="btn btn-add-to-cart" onclick='addToCart({id: "rolex-003", name: "GMT-Master II", price: 10200, image: "https://images.unsplash.com/photo-1547996160-81dfa63595aa?ixlib=rb-4.0.3&auto=format&fit=crop&w=1350&q=80"})'>AÑADIR</button>
+                </div>
+                <!-- Producto 4 -->
+                <div class="product-card">
+                    <a href="/product.html?slug=rolex-datejust">
+                        <div class="product-image">
+                            <img src="https://images.unsplash.com/photo-1523170335258-f5ed11844a49?ixlib=rb-4.0.3&auto=format&fit=crop&w=1350&q=80" alt="Rolex Datejust" loading="lazy">
+                        </div>
+                        <h3 class="product-title">Datejust 41</h3>
+                        <p class="product-price">$8,300</p>
+                    </a>
+                    <button class="btn btn-add-to-cart" onclick='addToCart({id: "rolex-004", name: "Datejust 41", price: 8300, image: "https://images.unsplash.com/photo-1523170335258-f5ed11844a49?ixlib=rb-4.0.3&auto=format&fit=crop&w=1350&q=80"})'>AÑADIR</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-logo">TEMPUS ELITE</div>
+            <div class="footer-links">
+                <a href="/about.html">About</a>
+                <a href="/contact.html">Contacto</a>
+                <a href="/privacy.html">Privacidad</a>
+                <a href="/terms.html">Términos</a>
+            </div>
+            <div class="footer-social">
+                <a href="#" aria-label="Instagram">IG</a>
+                <a href="#" aria-label="Facebook">FB</a>
+                <a href="#" aria-label="Pinterest">PT</a>
+            </div>
+            <div class="footer-certificate">
+                <span class="badge">Autenticidad Certificada</span>
+            </div>
+            <div class="footer-copyright">
+                &copy; 2025 Tempus Elite. Donde el tiempo se convierte en legado.
+            </div>
+        </div>
+    </footer>
+
+    <!-- Drawer del Carrito -->
+    <div class="cart-drawer" id="cart-drawer">
+        <div class="cart-drawer-header">
+            <h3>Tu carrito</h3>
+            <button class="close-drawer" id="close-cart">&times;</button>
+        </div>
+        <div class="cart-drawer-items" id="cart-items">
+            <p class="empty-cart">Tu carrito está vacío.</p>
+        </div>
+        <div class="cart-drawer-footer">
+            <div class="cart-total">
+                <span>Total:</span>
+                <span id="cart-total-price">$0</span>
+            </div>
+            <a href="/checkout.html" class="btn btn-primary btn-block">PROCEDER AL PAGO</a>
+        </div>
+    </div>
+    <div class="overlay" id="overlay"></div>
+
+    <script src="../js/main.js"></script>
+    <script src="../js/cart.js"></script>
+</body>
+</html>
